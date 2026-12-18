@@ -13,8 +13,6 @@ Le FPGA dessine l'image et lit les encodeurs. Linux fait tourner le jeu. Nos dri
 |:---:|:---:|:---:|:---:|:---:|
 | **1280 × 720** | **64 sprites** | **74,24 MHz** | **60 images/s** | **0** |
 
-**Najd Ben Saad et Yassin Garafi**, ENSEA, 3e année ESE, 2026-2027.
-Sujets de Laurent Fiack : [ENSEA_3ESE_socfpga_public](https://github.com/lfiack/ENSEA_3ESE_socfpga_public).
 
 ## Les quatre TP
 
