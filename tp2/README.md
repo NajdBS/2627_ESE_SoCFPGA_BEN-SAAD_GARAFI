@@ -20,6 +20,11 @@ Le nom du fichier `/proc` est un paramètre du module. La période est en millis
 </p>
 <p align="center"><em>Les deux programmes, puis les deux modules. La période passe de 1000 à 200 ms en écrivant dans <code>/proc/ma_led</code>.</em></p>
 
+<p align="center">
+  <img src="../docs/gif/tp2_led.gif" width="480" alt="La LED du HPS clignote à trois vitesses différentes">
+</p>
+<p align="center"><em>La LED du HPS change de vitesse quand on écrit une nouvelle période dans <code>/proc</code> (deux extraits de la même vidéo).</em></p>
+
 Avant les essais, `echo none > /sys/class/leds/hps_led0/trigger` libère la LED. Sinon, le noyau continue à la faire clignoter lui-même.
 
 Pour compiler, avec les variables `ARCH`, `CROSS_COMPILE` et `KERNEL_SOURCE` de la [vue d'ensemble](../README.md#lancer-le-jeu) :
