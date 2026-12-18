@@ -18,6 +18,11 @@
 
 Le menu de départ règle les noms, la durée (15 à 300 s), les vies (1 à 5) et la vitesse (3 niveaux).
 
+<p align="center">
+  <img src="../docs/images/tp4_menu.png" width="428" alt="Menu du jeu avec les noms, la durée, les vies et la vitesse">
+</p>
+<p align="center"><em>Le menu avant la partie : ici, la vitesse vient de passer à Rapide.</em></p>
+
 ## Étape 1 : les encodeurs
 
 [`encoder_avalon.vhd`](hw/encoder_avalon/encoder_avalon.vhd) renvoie le déplacement depuis la dernière lecture, puis repart de zéro. Un seul driver, [`driver_encoder.c`](sw/driver_encoder/driver_encoder.c), gère les deux encodeurs : Linux appelle `probe` pour chacun, et chaque instance a ses propres données.

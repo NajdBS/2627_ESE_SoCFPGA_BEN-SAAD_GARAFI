@@ -13,8 +13,9 @@ Le FPGA dessine l'image et lit les encodeurs. Linux fait tourner le jeu. Nos dri
 |:---:|:---:|:---:|:---:|:---:|
 | **1280 × 720** | **64 sprites** | **74,24 MHz** | **60 images/s** | **0** |
 
-
 ## Les quatre TP
+
+**Les quatre TP sont terminés et testés sur la carte.**
 
 | TP | Ce qui a été réalisé | Compte-rendu |
 |:---:|---|:---:|
