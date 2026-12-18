@@ -1,0 +1,1 @@
+#define CUSTOM_LEDS_0_BASE 0x0
