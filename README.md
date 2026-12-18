@@ -15,7 +15,7 @@ Le FPGA dessine l'image et lit les encodeurs. Linux fait tourner le jeu. Nos dri
 
 ## Les quatre TP
 
-**Les quatre TP sont terminés et testés sur la carte.**
+**Les quatre TP sont terminés et testés sur la carte**, jusqu'au jeu complet du TP4.
 
 | TP | Ce qui a été réalisé | Compte-rendu |
 |:---:|---|:---:|
