@@ -1,1 +1,44 @@
+# Dossier de build lourd (reste en local uniquement, jamais pousse sur GitHub)
 emb/
+
+# Fichiers compiles C et modules noyau
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.a
+Module.symvers
+modules.order
+.tmp_versions/
+.*.cmd
+blink_sysfs
+blink_mmap
+blink_leds
+breakout
+
+# Fichiers generes Quartus / Platform Designer / images disque
+*.sof
+*.rbf
+*.sopcinfo
+*.rpt
+*.summary
+*.pin
+*.jdi
+*.sld
+*.qws
+*.zip
+*.img
+*.tar.bz2
+db/
+incremental_db/
+output_files/
+soc_system/synthesis/
+greybox_tmp/
+
+# Fichiers temporaires / editeurs
+*~
+*.swp
+.DS_Store
+Thumbs.db
