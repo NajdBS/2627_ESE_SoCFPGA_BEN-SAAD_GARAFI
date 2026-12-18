@@ -26,6 +26,8 @@ Le FPGA dessine l'image et lit les encodeurs. Linux fait tourner le jeu. Nos dri
 
 Chaque compte-rendu contient les résultats obtenus sur la carte et les réponses aux questions du sujet.
 
+Les questions posées pendant les séances, avec nos réponses, sont dans [questions.md](questions.md).
+
 ## Matériel
 
 <p align="center">
@@ -122,6 +124,7 @@ insmod driver_game.ko
 
 ```text
 ├── README.md      vue d'ensemble
+├── questions.md   questions des séances
 ├── docs/          images et GIF
 ├── tp1/           configuration de démarrage
 ├── tp2/           LED du HPS : 2 programmes et 2 modules
