@@ -123,8 +123,6 @@ insmod driver_game.ko
 ## Organisation du dépôt
 
 ```text
-├── README.md      vue d'ensemble
-├── questions.md   questions des séances
 ├── docs/          images et GIF
 ├── tp1/           configuration de démarrage
 ├── tp2/           LED du HPS : 2 programmes et 2 modules
@@ -133,6 +131,8 @@ insmod driver_game.ko
     ├── hw/        IP VHDL, PLL et top-level
     ├── sw/        driver_encoder, driver_game et le jeu
     └── *.dts      device-tree final des TP3 et TP4
+├── README.md      vue d'ensemble
+├── questions.md   questions des séances
 ```
 
 Le noyau, U-Boot et la chaîne de compilation restent en local, car ils sont trop volumineux pour GitHub. Le projet Quartus part du GHRD de Terasic : `tp4/hw` contient nos IP et les fichiers modifiés.
